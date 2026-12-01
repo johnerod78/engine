@@ -1,0 +1,5 @@
+git pull
+# create or edit the files, then:
+git add requirements.txt package.json
+git commit -m "Add requirements"
+git push
